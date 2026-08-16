@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#0b0d0e" />
+      <stop offset="100%" stop-color="#16201a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+
+  <!-- subtle network motif -->
+  <g fill="none" stroke="#9fbf3a" stroke-opacity="0.12" stroke-width="2">
+    <path d="M120 480 L300 380 L480 520 L720 380 L960 480" />
+    <path d="M180 140 L360 90 L540 200 L780 120 L1020 160" />
+  </g>
+
+  <!-- typographic identity -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f4f1e9" text-anchor="start">
+    <text x="72" y="190" font-size="44" font-weight="600">Udit Deval</text>
+    <text x="72" y="250" font-size="28" fill="#cfd6c0">Software Engineering  ·  AI &amp; ML</text>
+  </g>
+
+  <!-- accent mark -->
+  <g transform="translate(920,380)">
+    <circle cx="0" cy="0" r="56" fill="#9fbf3a" opacity="0.95" />
+    <circle cx="0" cy="0" r="36" fill="#0b0d0e" />
+    <circle cx="0" cy="0" r="6" fill="#9fbf3a" />
+  </g>
+</svg>
